@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>葉の青さ計算 → Excel</title>
+<title>葉の青さ計算 → Excel.depo</title>
 <style>
 :root{--bg:#f6f7f4;--card:#fff;--ink:#1f2a1f;--sub:#667366;--line:#dfe4dc;--ac:#2f6f3e;--acw:#e6f1e8;--err:#a3261c;
  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -40,7 +40,8 @@ th:first-child,td:first-child{text-align:left}th{color:var(--sub)}tr.t td{font-w
 <body>
 <main>
 <h1>葉の青さ計算 → Excel</h1>
-<p class="lead">白い紙(黒い机の上でもOK)の葉片の写真をドロップすると、葉を自動で抽出し、全画素のRGB・−log(R/B)・倍率値と平均をExcelにします。画像はこのブラウザの中だけで処理され、外には送られません。</p>
+<p class="lead">白い紙(黒い机の上でもOK)の葉片の写真をドロップすると、葉を自動で抽出し、全画素のRGB・−log(R/B)・倍率値と平均をExcelにします。画像はこのブラウザの中だけで処理され、外には送られません。<br>
+試しに行う場合はgithubに画像を上げているためそれを使うか、そこら辺の葉っぱを四角く切り白い紙の上において写真を取りjpegで500kb未満に圧縮して上げてください</p>
 <div id="drop" tabindex="0" role="button"><b>ここに画像をドロップ(またはクリックして選択)</b><span>JPG / PNG など・複数枚OK(まとめて1つのExcelにできます)</span></div>
 <input id="file" type="file" accept="image/*" multiple hidden>
 <details open><summary>設定</summary><div class="opts">
